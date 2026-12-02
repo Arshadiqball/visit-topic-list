@@ -1,0 +1,13 @@
+{
+  "allowed": [
+    "meals",
+    "walks",
+    "mail",
+    "appointment ride"
+  ],
+  "picked": [
+    "meals",
+    "walks",
+    "mail"
+  ]
+}
